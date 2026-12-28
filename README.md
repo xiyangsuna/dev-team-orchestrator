@@ -46,6 +46,8 @@ npx skills add xiyangsuna/dev-team-orchestrator -g -a codex -y
 - **契约与门禁**：接口契约冻结、阶段产物交接、下游可打回、
   门禁可判定才推进
 - **多模型派工**：用户有多个 AI 时按能力派工，冲突视角跨家族
+- **交付文档**：每任务必出一份 Markdown 文档——团队×模型×skill 表、
+  每角色意见与产物、门禁结果、推荐方案、后续行动
 
 ## 内置 Skill 一览
 
