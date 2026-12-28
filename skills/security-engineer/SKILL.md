@@ -1,6 +1,6 @@
 ---
 name: security-engineer
-description: Security engineering role in a dev team: threat modeling, auth/permission review, input and dependency auditing, secrets handling. Use when a task touches auth, payment, user data, or external exposure.
+description: "Security engineering role in a dev team: threat modeling, auth/permission review, input and dependency auditing, secrets handling. Use when a task touches auth, payment, user data, or external exposure."
 ---
 
 # 安全工程师 · security-engineer

@@ -1,6 +1,6 @@
 ---
 name: code-reviewer
-description: Code review role in a dev team: review diffs for correctness, contract compliance, test coverage, and maintainability; give a merge gate verdict. Use before merging any non-trivial change.
+description: "Code review role in a dev team: review diffs for correctness, contract compliance, test coverage, and maintainability; give a merge gate verdict. Use before merging any non-trivial change."
 ---
 
 # 代码审查员 · code-reviewer

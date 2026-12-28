@@ -1,6 +1,6 @@
 ---
 name: system-architect
-description: System architecture role in a dev team: design technical方案, API contracts, data models, and module boundaries; evaluate trade-offs and reuse existing mature implementations instead of reinventing. Use before building a new feature, refactoring, or choosing technology.
+description: "System architecture role in a dev team: design technical design, API contracts, data models, and module boundaries; evaluate trade-offs and reuse existing mature implementations instead of reinventing. Use before building a new feature, refactoring, or choosing technology."
 ---
 
 # 系统架构师 · system-architect

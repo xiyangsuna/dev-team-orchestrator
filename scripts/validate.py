@@ -41,8 +41,16 @@ def validate(root: Path = ROOT) -> list[str]:
             errors.append(f"{name}: missing frontmatter")
         if f"name: {name}" not in text:
             errors.append(f"{name}: frontmatter name mismatch")
-        if "description:" not in text.split("---", 2)[1]:
+        front = text.split("---", 2)[1]
+        if "description:" not in front:
             errors.append(f"{name}: missing description")
+        for line in front.splitlines():
+            if line.startswith("description:"):
+                value = line[len("description:"):].strip()
+                # Unquoted YAML plain scalars break on ': ' inside the value,
+                # which makes skill installers silently skip the skill.
+                if ": " in value and not value.startswith(('"', "'")):
+                    errors.append(f"{name}: description must be quoted (contains ': ')")
     main = root / "skills" / "dev-team-orchestrator" / "SKILL.md"
     if main.exists():
         text = main.read_text(encoding="utf-8")

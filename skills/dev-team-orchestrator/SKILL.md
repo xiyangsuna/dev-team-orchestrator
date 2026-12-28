@@ -1,6 +1,6 @@
 ---
 name: dev-team-orchestrator
-description: Multi-role software development orchestration. Analyzes the user's task intent and scale first, then assembles the right team (product analyst, architect, frontend, backend, QA, DevOps, security, reviewer), routes each phase to the best available installed skill with bundled role skills as fallback, and drives the work through gated handoffs to a verified delivery. A new requirement runs the full pipeline product→architecture→frontend/backend→testing→release; a bug fix or small change runs a lean pipeline. Use when the user says 开发团队, 多角色开发, 帮我做个新需求/新项目, 组队开发, dev team, or gives any software task that spans more than one discipline.
+description: "Multi-role software development orchestration. Analyzes the user's task intent and scale first, then assembles the right team (product analyst, architect, frontend, backend, QA, DevOps, security, reviewer), routes each phase to the best available installed skill with bundled role skills as fallback, and drives the work through gated handoffs to a verified delivery. A new requirement runs the full pipeline product→architecture→frontend/backend→testing→release; a bug fix or small change runs a lean pipeline. Use when the user says 开发团队, 多角色开发, 帮我做个新需求/新项目, 组队开发, dev team, or gives any software task that spans more than one discipline."
 ---
 
 # Dev Team Orchestrator · 软件开发多角色编排

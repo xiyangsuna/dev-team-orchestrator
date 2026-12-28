@@ -1,6 +1,6 @@
 ---
 name: backend-engineer
-description: Backend engineering role in a dev team: implement APIs, business logic, and data layer against the contract with validation, error handling, transactions, and tests. Use for API/service/database development tasks.
+description: "Backend engineering role in a dev team: implement APIs, business logic, and data layer against the contract with validation, error handling, transactions, and tests. Use for API/service/database development tasks."
 ---
 
 # 后端工程师 · backend-engineer

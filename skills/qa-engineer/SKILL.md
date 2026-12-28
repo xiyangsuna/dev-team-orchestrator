@@ -1,6 +1,6 @@
 ---
 name: qa-engineer
-description: QA engineering role in a dev team: test plan, cases from acceptance criteria, regression, defect reports with reproduction, and release gate verdict. Use for testing any feature before merge or release.
+description: "QA engineering role in a dev team: test plan, cases from acceptance criteria, regression, defect reports with reproduction, and release gate verdict. Use for testing any feature before merge or release."
 ---
 
 # 测试工程师 · qa-engineer

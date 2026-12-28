@@ -1,6 +1,6 @@
 ---
 name: frontend-engineer
-description: Frontend engineering role in a dev team: build pages and components against the API contract with精品 UI quality, state management, error/empty/loading states, and integration verification. Use for any UI/page/component development task.
+description: "Frontend engineering role in a dev team: build pages and components against the API contract with精品 UI quality, state management, error/empty/loading states, and integration verification. Use for any UI/page/component development task."
 ---
 
 # 前端工程师 · frontend-engineer

@@ -1,6 +1,6 @@
 ---
 name: devops-engineer
-description: DevOps role in a dev team: CI/CD, deployment, environment config, monitoring, and rollback plans. Use for release, deployment, infrastructure, and incident tasks.
+description: "DevOps role in a dev team: CI/CD, deployment, environment config, monitoring, and rollback plans. Use for release, deployment, infrastructure, and incident tasks."
 ---
 
 # 运维工程师 · devops-engineer

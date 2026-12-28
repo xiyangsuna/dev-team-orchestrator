@@ -1,6 +1,6 @@
 ---
 name: product-analyst
-description: Product analysis role in a dev team: turn a vague requirement into a testable PRD with user stories, scope cuts, priorities, and acceptance criteria. Use when a new requirement or feature needs product analysis before design and development.
+description: "Product analysis role in a dev team: turn a vague requirement into a testable PRD with user stories, scope cuts, priorities, and acceptance criteria. Use when a new requirement or feature needs product analysis before design and development."
 ---
 
 # 产品分析师 · product-analyst
